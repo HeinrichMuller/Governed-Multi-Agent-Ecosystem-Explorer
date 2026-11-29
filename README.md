@@ -1,9 +1,11 @@
 # Governed, Collaborative Multi Agent Ecosystem Explorer
 
-Companion to the LinkedIn article "The Future of Agentic AI: Governed, Collaborative Multi Agent Ecosystems" and to the earlier Agentic AI Architecture Explorer.
+Companion to the LinkedIn article "The Future of Agentic AI: Governed, Collaborative Multi Agent Ecosystems" and to the earlier [Agentic AI Architecture Explainer](https://heinrichmuller.github.io/Agentic-AI-Architecture-Explainer/).
+
+**Open the interactive explorer: [heinrichmuller.github.io/Governed-Multi-Agent-Ecosystem-Explorer](https://heinrichmuller.github.io/Governed-Multi-Agent-Ecosystem-Explorer/)**
 
 ## What it is
-One self-contained static page, `index.html`, with inline CSS, inline JS and inline SVG. It has no external CDNs or assets, so it works on GitHub Pages as is (rename nothing, just publish the folder). Nothing has been published yet.
+One self-contained static page, `index.html`, with inline CSS, inline JS and inline SVG. It has no external CDNs or assets, so it works on GitHub Pages as is and is published at the link above.
 
 ## Views (hash routes)
 - `#/` Overview: the network diagram (layout and wording match ecosystem-diagram-v2.png). Every block is clickable and keyboard accessible.
